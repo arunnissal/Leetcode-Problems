@@ -1,5 +1,4 @@
-# Last updated: 7/9/2026, 10:14:29 AM
-class Solution(object):
-    def isAnagram(self, s, t):
-        return sorted(s)==sorted(t)
-        
+# Last updated: 12/10/2026, 9:22:59 AM
+1class Solution(object):
+2    def isAnagram(self, s, t):
+3        return sorted(s)==sorted(t)        
