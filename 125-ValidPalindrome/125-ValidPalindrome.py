@@ -1,11 +1,11 @@
-# Last updated: 7/9/2026, 10:15:06 AM
-class Solution(object):
-    def isPalindrome(self, s):
-        a=list(map(str,str(s)))
-        b=[]
-        for i in a:
-            if i.isalnum():
-                b.append(i.lower())
-        c=''.join(b)
-        return c==c[::-1]
-        
+# Last updated: 12/10/2026, 9:13:53 AM
+1class Solution(object):
+2    def isPalindrome(self, s):
+3        c=""
+4        for i in s:
+5            if i.isalnum():
+6                c+=i
+7        c=''.join(c.lower())
+8        d=c[::-1]
+9        return c==d
+10        
