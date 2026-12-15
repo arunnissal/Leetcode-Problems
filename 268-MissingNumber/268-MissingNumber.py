@@ -1,12 +1,11 @@
-# Last updated: 7/9/2026, 10:14:23 AM
-class Solution(object):
-    def missingNumber(self, nums):
-        nums.sort()
-        a=0
-        for i in nums:
-            if a==i:
-                a+=1
-                continue
-            break
-        return a
-        
+# Last updated: 12/15/2026, 6:46:28 PM
+1class Solution(object):
+2    def missingNumber(self, nums):
+3        """
+4        :type nums: List[int]
+5        :rtype: int
+6        """
+7        for i in range(len(nums)+1):
+8            if i not in nums:
+9                return i
+10        return -1
