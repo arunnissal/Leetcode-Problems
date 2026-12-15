@@ -1,11 +1,13 @@
-# Last updated: 12/15/2026, 6:46:28 PM
+# Last updated: 12/15/2026, 6:48:57 PM
 1class Solution(object):
 2    def missingNumber(self, nums):
 3        """
 4        :type nums: List[int]
 5        :rtype: int
 6        """
-7        for i in range(len(nums)+1):
-8            if i not in nums:
-9                return i
-10        return -1
+7        a=set(nums)
+8        l=len(nums)
+9        for i in range(l+1):
+10            if i not in a:
+11                return i
+12        return -1
